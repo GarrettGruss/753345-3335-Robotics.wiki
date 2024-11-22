@@ -5,7 +5,7 @@ Assembly the robot according to the following schematic.
 ![frc-control-system-layout-rev](https://github.com/user-attachments/assets/230c2e31-0787-436d-bdf0-c637133672fb)
 
 See below physical example
-[ ACtual picture of assembled robot electronics]
+![iPDXFEP](https://github.com/user-attachments/assets/4e35bfbe-304b-4969-8a81-14558cfc9551)
 
 ## Step 2: Push code
 Build and deploy code
