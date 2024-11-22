@@ -7,8 +7,14 @@ Assembly the robot according to the following schematic.
 See below physical example
 [ ACtual picture of assembled robot electronics]
 
-## Step 2
-- Action 1
+## Step 2: Push code
+Build and deploy code
+```powershell
+./gradlew build; ./gradlew deploy
+```
+
+
+
 do this
 - Action 2
 ## Step 3
